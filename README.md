@@ -32,6 +32,20 @@ Estou sempre em busca de novos desafios e continuo estudando para evoluir minhas
 ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?logo=googleappsscript&logoColor=white)
 
 
+
+---
+
+## 📊 Estatísticas no GitHub
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Luis-Renato-art&show_icons=true&theme=default" alt="Estatísticas do GitHub"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luis-Renato-art&layout=compact&theme=default" alt="Linguagens mais usadas"/>
+</div>
+
+
+
+
+
 ---
 
 ## 🤝 Vamos trabalhar juntos?
@@ -41,6 +55,6 @@ Se você procura um desenvolvedor para sua equipe ou projeto comercial:
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:luisrenatooficial01@gmail.com)
 
 ## 🚀 Vamos fazer um projeto?
-Quer automatizar sua comunidade, criar um bot ou tirar uma ideia do papel? Me chama:
+Quer automatizar sua comunidade, criar um bot ou tirar uma ideia do papel? Me da um oi:
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.com/users/1048707744028430457)
