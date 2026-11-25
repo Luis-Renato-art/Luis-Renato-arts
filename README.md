@@ -20,13 +20,27 @@ Estou sempre em busca de novos desafios e continuo estudando para evoluir minhas
 
 **Uso no dia a dia:**
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Node.js](https://shields.io)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 
 **Estudando atualmente:**
 
-![React](https://shields.io)
-![Python](https://shields.io)
-![Google Apps Script](https://shields.io)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?logo=googleappsscript&logoColor=white)
+
+
+---
+
+## 🤝 Vamos trabalhar juntos?
+Se você procura um desenvolvedor para sua equipe ou projeto comercial:
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-renato-dev/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:luisrenatooficial01@gmail.com)
+
+## 🚀 Vamos fazer um projeto?
+Quer automatizar sua comunidade, criar um bot ou tirar uma ideia do papel? Me chama:
+
+[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.com/users/1048707744028430457)
