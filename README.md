@@ -55,6 +55,7 @@ Se você procura um desenvolvedor para sua equipe ou projeto comercial:
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:luisrenatooficial01@gmail.com)
 
 ## 🚀 Vamos fazer um projeto?
-Quer automatizar sua comunidade, criar um bot ou tirar uma ideia do papel? Me da um oi:
+Quer automatizar sua comunidade, criar um bot ou tirar uma ideia do papel? 
+Me da um oi:
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.com/users/1048707744028430457)
