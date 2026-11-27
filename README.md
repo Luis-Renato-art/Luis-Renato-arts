@@ -1,10 +1,10 @@
 
-### Olá, eu sou o Renato 👋
+### Olá, me chamo Renato 🌻
 **Desenvolvedor Web | Automação & Bots | Criador de Soluções para Comunidades**
 
 Sou da comunidade de Aratuba (Vera Cruz - BA). Em busca de novos horizontes, resolvi me aventurar nas comunidades de RPG online. Na comunidade em que eu participava, todas as ações eram feitas manualmente — desde fichas até cálculos de valores — o que deixava o jogo lento, já que tudo dependia de alguém atualizar na mão.
 
-Para ajudar, procurei formas de resolver esse problema e a solução se resumiu a uma palavra: **programação**. Por coincidência, encontrei um curso do DevClub em parceria com a Hostinger (*Programação com IA do Zero*). Comecei a acompanhar e percebi que era exatamente o que precisávamos — não literalmente apenas o conteúdo da aula, mas a base necessária para criar nossos proprios sistemas.
+Para ajudar, procurei formas de resolver esse problema e a solução se resumiu a uma palavra: **programação**. Encontrei um curso do DevClub em parceria com a Hostinger  (*Programação com IA do Zero*). Comecei a acompanhar e percebi que era exatamente o que precisávamos — não literalmente apenas o conteúdo da aula, mas a base necessária para criar nossos proprios sistemas.
 
 
 A partir disso, passamos a usar uma planilha como banco de dados integrada com contas dos jogadores, lojas e processamento em tempo quase real. **Por que contei isso?** Porque esse foi o gatilho que me tornou um desenvolvedor, e hoje pretendo levar essa área para a vida.
@@ -49,12 +49,12 @@ Estou sempre em busca de novos desafios e continuo estudando para evoluir minhas
 ---
 
 ## 🤝 Vamos trabalhar juntos?
-Se você procura um desenvolvedor para sua equipe ou projeto comercial:
+
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-renato-dev/)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:luisrenatooficial01@gmail.com)
 
-## 🚀 Vamos fazer um projeto?
-Quer automatizar sua comunidade, criar um bot ou tirar uma ideia do papel? Me da um oi:
+## 🚀 Tem um projeto em mente?
+
 
 [![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.com/users/1048707744028430457)
