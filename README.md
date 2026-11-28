@@ -46,8 +46,6 @@ Estou sempre em busca de novos desafios e continuo estudando para evoluir minhas
 
 
 
----
-
 ## 🤝 Vamos trabalhar juntos?
 
 
