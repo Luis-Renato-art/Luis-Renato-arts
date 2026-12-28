@@ -33,15 +33,6 @@ Estou sempre em busca de novos desafios e continuo estudando para evoluir minhas
 
 
 
----
-
-## 📊 Estatísticas
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Luis-Renato-art&show_icons=true&theme=default" alt="Estatísticas do GitHub"/>
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luis-Renato-art&layout=compact&theme=default" alt="Linguagens mais usadas"/>
-</div>
-
 
 
 
